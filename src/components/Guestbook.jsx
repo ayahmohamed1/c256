@@ -41,7 +41,7 @@ export default function Guestbook({ couple }) {
           particleCount: 55,
           spread: 70,
           origin: { y: 0.7 },
-          colors: ['#6B0F23', '#C8B896', '#7B112E'],
+          colors: ['#84543D', '#C8B896', '#84543D'],
         });
       } catch (err) {
         console.error(err);
@@ -55,10 +55,10 @@ export default function Guestbook({ couple }) {
 
   return (
     <section id="guestbook" className="py-10 sm:py-14 px-4 max-w-md mx-auto text-center">
-      <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#6B0F23] uppercase mb-1">
+      <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#84543D] uppercase mb-1">
         GUESTBOOK
       </h2>
-      <p className="font-serif text-xs text-[#6B0F23]/75 tracking-wide mb-6">
+      <p className="font-serif text-xs text-[#84543D]/75 tracking-wide mb-6">
         Leave your prayers and blessings for {couple?.primary || 'the couple'}
       </p>
 
@@ -69,7 +69,7 @@ export default function Guestbook({ couple }) {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="mb-4 p-3.5 rounded-2xl bg-[#6B0F23] text-white flex items-center justify-center gap-2 text-xs font-serif shadow-md overflow-hidden"
+            className="mb-4 p-3.5 rounded-2xl bg-[#84543D] text-white flex items-center justify-center gap-2 text-xs font-serif shadow-md overflow-hidden"
           >
             <CheckCircle2 className="w-4 h-4 text-[#D4AF37]" />
             <span>Thank you! Your wish has been sent</span>
@@ -86,7 +86,7 @@ export default function Guestbook({ couple }) {
             placeholder="Your Name"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#6B0F23]/20 focus:border-[#7B112E] focus:outline-none text-xs text-[#6B0F23] shadow-xs"
+            className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#84543D]/20 focus:border-[#84543D] focus:outline-none text-xs text-[#84543D] shadow-xs"
           />
         </div>
 
@@ -97,7 +97,7 @@ export default function Guestbook({ couple }) {
             placeholder="Write your wishes..."
             value={wishes}
             onChange={(e) => setWishes(e.target.value)}
-            className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#6B0F23]/20 focus:border-[#7B112E] focus:outline-none text-xs text-[#6B0F23] shadow-xs resize-none"
+            className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#84543D]/20 focus:border-[#84543D] focus:outline-none text-xs text-[#84543D] shadow-xs resize-none"
           />
         </div>
 
@@ -106,7 +106,7 @@ export default function Guestbook({ couple }) {
           whileTap={{ scale: 0.98 }}
           type="submit"
           disabled={isSubmitting}
-          className="w-full py-3 rounded-full bg-[#6B0F23] hover:bg-[#500A1A] text-white font-serif text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2 shadow-md cursor-pointer transition-colors"
+          className="w-full py-3 rounded-full bg-[#84543D] hover:bg-[#84543D] text-white font-serif text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2 shadow-md cursor-pointer transition-colors"
         >
           <Send className="w-3.5 h-3.5" />
           <span>{isSubmitting ? 'Sending...' : 'Send Wishes'}</span>

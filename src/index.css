@@ -6,13 +6,13 @@
   --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-cormorant: "Cormorant Garamond", Georgia, serif;
 
-  --color-cream-50: #FCFBF7;
-  --color-cream-100: #F7F4EC;
+  --color-cream-50: #F8F0E5;
+  --color-cream-100: #F8F0E5;
   --color-cream-200: #EFE9DC;
   --color-cream-300: #E2D9C5;
 
   --color-navy-950: #060D17;
-  --color-navy-900: #0B192C;
+  --color-navy-900: #84543D;
   --color-navy-800: #142845;
   --color-navy-700: #1E3E62;
   --color-navy-600: #2B527E;
@@ -30,8 +30,8 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: #F7F4EC;
-  color: #0B192C;
+  background-color: #F8F0E5;
+  color: #84543D;
   font-family: var(--font-sans);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -58,7 +58,7 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #F7F4EC;
+  background: #F8F0E5;
 }
 ::-webkit-scrollbar-thumb {
   background: #C5A059;
@@ -70,8 +70,8 @@ body {
 
 /* Selection */
 ::selection {
-  background: #0B192C;
-  color: #F7F4EC;
+  background: #84543D;
+  color: #F8F0E5;
 }
 
 /* Smooth scrolling */

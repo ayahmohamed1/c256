@@ -102,7 +102,7 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
         particleCount: 50,
         spread: 60,
         origin: { y: 0.6 },
-        colors: ['#6B0F23', '#C8B896', '#7B112E'],
+        colors: ['#84543D', '#C8B896', '#84543D'],
       });
     } catch (err) {
       console.error(err);
@@ -123,53 +123,53 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
 
       <div className="relative z-10 flex flex-col items-center">
         {/* Title: RECEPTION INFO */}
-        <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#6B0F23] uppercase">
+        <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#84543D] uppercase">
           RECEPTION INFO
         </h2>
 
         {/* Subtitle */}
-        <p className="font-serif text-xs sm:text-sm font-semibold tracking-[0.15em] text-[#6B0F23] uppercase mt-1 mb-6">
+        <p className="font-serif text-xs sm:text-sm font-semibold tracking-[0.15em] text-[#84543D] uppercase mt-1 mb-6">
           THE RECEPTION WILL TAKE PLACE AT:
         </p>
 
         {/* Time */}
-        <div className="font-serif text-2xl sm:text-3xl text-[#6B0F23] font-normal tracking-wide mb-3">
+        <div className="font-serif text-2xl sm:text-3xl text-[#84543D] font-normal tracking-wide mb-3">
           {eventDate.time}
         </div>
 
         {/* Date Row: SATURDAY | 08 | AUGUST */}
-        <div className="flex items-center justify-center gap-3 sm:gap-4 my-2 text-[#6B0F23]">
+        <div className="flex items-center justify-center gap-3 sm:gap-4 my-2 text-[#84543D]">
           <span className="font-serif text-xs sm:text-sm tracking-[0.2em] uppercase font-semibold">
             {eventDate.dayOfWeek}
           </span>
-          <span className="text-[#6B0F23]/40 text-base font-light">|</span>
+          <span className="text-[#84543D]/40 text-base font-light">|</span>
           <span className="font-serif text-2xl sm:text-3xl font-normal tracking-tight">
             {eventDate.dayNumber}
           </span>
-          <span className="text-[#6B0F23]/40 text-base font-light">|</span>
+          <span className="text-[#84543D]/40 text-base font-light">|</span>
           <span className="font-serif text-xs sm:text-sm tracking-[0.2em] uppercase font-semibold">
             {eventDate.monthName}
           </span>
         </div>
 
         {/* Year */}
-        <div className="font-serif text-base sm:text-lg text-[#6B0F23] font-normal tracking-wide mt-1 mb-1">
+        <div className="font-serif text-base sm:text-lg text-[#84543D] font-normal tracking-wide mt-1 mb-1">
           {eventDate.year}
         </div>
 
         {/* Venue */}
         {venue?.name && (
-          <p className="font-serif text-xs sm:text-sm font-semibold tracking-[0.18em] text-[#6B0F23]/90 uppercase mb-7">
+          <p className="font-serif text-xs sm:text-sm font-semibold tracking-[0.18em] text-[#84543D]/90 uppercase mb-7">
             {venue.name}
           </p>
         )}
 
         {/* COUNTDOWN */}
         <div className="mb-8">
-          <h3 className="font-serif text-sm sm:text-base font-bold tracking-[0.25em] text-[#6B0F23] uppercase mb-2">
+          <h3 className="font-serif text-sm sm:text-base font-bold tracking-[0.25em] text-[#84543D] uppercase mb-2">
             COUNTDOWN
           </h3>
-          <p className="font-serif text-xs sm:text-sm text-[#8B1E37] tracking-wide">
+          <p className="font-serif text-xs sm:text-sm text-[#84543D] tracking-wide">
             {timeLeft.days} days {timeLeft.hours} hours {timeLeft.minutes} min {timeLeft.seconds} sec
           </p>
         </div>
@@ -178,12 +178,12 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
         <div className="w-full my-4">
           <CelestialCalendarFrame className="w-full">
             {/* Calendar Month Header */}
-            <h4 className="font-serif text-sm sm:text-base font-bold text-[#6B0F23] mb-4 text-center">
+            <h4 className="font-serif text-sm sm:text-base font-bold text-[#84543D] mb-4 text-center">
               {eventDate.monthName.charAt(0) + eventDate.monthName.slice(1).toLowerCase()} {eventDate.year}
             </h4>
 
             {/* Weekday Row: Mo Tu We Th Fr Sa Su */}
-            <div className="grid grid-cols-7 text-center text-[11px] font-semibold text-[#6B0F23]/80 mb-2">
+            <div className="grid grid-cols-7 text-center text-[11px] font-semibold text-[#84543D]/80 mb-2">
               <span>Mo</span>
               <span>Tu</span>
               <span>We</span>
@@ -202,13 +202,13 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
                   ) : slot.isHighlighted ? (
                     // Solid dark burgundy HEART with white number inside!
                     <div className="relative flex items-center justify-center">
-                      <Heart className="w-7 h-7 sm:w-8 sm:h-8 text-[#6B0F23] fill-[#6B0F23]" />
+                      <Heart className="w-7 h-7 sm:w-8 sm:h-8 text-[#84543D] fill-[#84543D]" />
                       <span className="absolute inset-0 flex items-center justify-center text-[10px] sm:text-xs font-bold text-white font-serif">
                         {slot.day}
                       </span>
                     </div>
                   ) : (
-                    <span className="text-[#6B0F23]/85 font-normal">
+                    <span className="text-[#84543D]/85 font-normal">
                       {slot.day}
                     </span>
                   )}
@@ -221,7 +221,7 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
         {/* Add to Calendar Link */}
         <button
           onClick={handleAddToCalendar}
-          className="font-serif text-xs sm:text-sm text-[#6B0F23] underline underline-offset-4 hover:text-[#500A1A] my-5 tracking-wide cursor-pointer transition-colors"
+          className="font-serif text-xs sm:text-sm text-[#84543D] underline underline-offset-4 hover:text-[#84543D] my-5 tracking-wide cursor-pointer transition-colors"
         >
           Add to Calendar
         </button>
@@ -231,7 +231,7 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.97 }}
           onClick={() => setIsAttendanceModalOpen(true)}
-          className="w-full max-w-[280px] py-3.5 px-6 rounded-full bg-[#6B0F23] hover:bg-[#500A1A] text-white font-serif tracking-[0.15em] font-semibold text-xs sm:text-sm uppercase shadow-[0_6px_20px_rgba(107,15,35,0.3)] transition-all cursor-pointer"
+          className="w-full max-w-[280px] py-3.5 px-6 rounded-full bg-[#84543D] hover:bg-[#84543D] text-white font-serif tracking-[0.15em] font-semibold text-xs sm:text-sm uppercase shadow-[0_6px_20px_rgba(132,84,61,0.3)] transition-all cursor-pointer"
         >
           CONFIRM ATTENDANCE
         </motion.button>
@@ -244,44 +244,44 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-[#4D0817]/80 backdrop-blur-xs flex items-center justify-center p-4 select-none"
+            className="fixed inset-0 z-50 bg-[#84543D]/80 backdrop-blur-xs flex items-center justify-center p-4 select-none"
             onClick={() => setIsAttendanceModalOpen(false)}
           >
             <motion.div
               initial={{ scale: 0.92, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.92, opacity: 0 }}
-              className="relative max-w-sm w-full bg-[#FAF8F5] rounded-3xl p-6 shadow-2xl border border-[#C8B896] text-center"
+              className="relative max-w-sm w-full bg-[#F8F0E5] rounded-3xl p-6 shadow-2xl border border-[#C8B896] text-center"
               onClick={(e) => e.stopPropagation()}
             >
               <button
                 onClick={() => setIsAttendanceModalOpen(false)}
-                className="absolute top-4 right-4 text-[#6B0F23]/60 hover:text-[#6B0F23] p-1.5"
+                className="absolute top-4 right-4 text-[#84543D]/60 hover:text-[#84543D] p-1.5"
               >
                 <X className="w-5 h-5" />
               </button>
 
-              <h3 className="font-serif text-xl font-bold text-[#6B0F23] mb-1">
+              <h3 className="font-serif text-xl font-bold text-[#84543D] mb-1">
                 Confirm Attendance
               </h3>
-              <p className="text-xs text-[#6B0F23]/70 mb-5">
+              <p className="text-xs text-[#84543D]/70 mb-5">
                 We would love to know if you can join us!
               </p>
 
               {isSuccess ? (
                 <div className="py-6 flex flex-col items-center justify-center space-y-2">
-                  <CheckCircle2 className="w-12 h-12 text-[#6B0F23]" />
-                  <p className="font-serif text-base font-bold text-[#6B0F23]">
+                  <CheckCircle2 className="w-12 h-12 text-[#84543D]" />
+                  <p className="font-serif text-base font-bold text-[#84543D]">
                     Attendance Confirmed!
                   </p>
-                  <p className="text-xs text-[#6B0F23]/70">
+                  <p className="text-xs text-[#84543D]/70">
                     Thank you {guestName}! See you soon.
                   </p>
                 </div>
               ) : (
                 <form onSubmit={handleConfirmAttendance} className="space-y-4 text-left">
                   <div>
-                    <label className="block text-xs font-serif font-bold text-[#6B0F23] mb-1">
+                    <label className="block text-xs font-serif font-bold text-[#84543D] mb-1">
                       Your Name
                     </label>
                     <input
@@ -290,12 +290,12 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
                       placeholder="e.g., Ahmed & Family"
                       value={guestName}
                       onChange={(e) => setGuestName(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#6B0F23]/20 focus:border-[#6B0F23] focus:outline-none text-xs text-[#6B0F23]"
+                      className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#84543D]/20 focus:border-[#84543D] focus:outline-none text-xs text-[#84543D]"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-serif font-bold text-[#6B0F23] mb-1">
+                    <label className="block text-xs font-serif font-bold text-[#84543D] mb-1">
                       Status
                     </label>
                     <div className="grid grid-cols-2 gap-2">
@@ -304,8 +304,8 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
                         onClick={() => setStatus('attending')}
                         className={`py-2 px-2 rounded-xl text-xs font-medium border cursor-pointer ${
                           status === 'attending'
-                            ? 'bg-[#6B0F23] text-white border-[#6B0F23]'
-                            : 'bg-white text-[#6B0F23] border-[#6B0F23]/20'
+                            ? 'bg-[#84543D] text-white border-[#84543D]'
+                            : 'bg-white text-[#84543D] border-[#84543D]/20'
                         }`}
                       >
                         Attending
@@ -315,8 +315,8 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
                         onClick={() => setStatus('declined')}
                         className={`py-2 px-2 rounded-xl text-xs font-medium border cursor-pointer ${
                           status === 'declined'
-                            ? 'bg-[#6B0F23] text-white border-[#6B0F23]'
-                            : 'bg-white text-[#6B0F23] border-[#6B0F23]/20'
+                            ? 'bg-[#84543D] text-white border-[#84543D]'
+                            : 'bg-white text-[#84543D] border-[#84543D]/20'
                         }`}
                       >
                         Cannot Attend
@@ -326,7 +326,7 @@ export default function CountdownCalendar({ eventDate, venue, couple }) {
 
                   <button
                     type="submit"
-                    className="w-full mt-2 py-3 rounded-full bg-[#6B0F23] hover:bg-[#500A1A] text-white font-serif text-xs uppercase tracking-wider font-semibold shadow-md cursor-pointer"
+                    className="w-full mt-2 py-3 rounded-full bg-[#84543D] hover:bg-[#84543D] text-white font-serif text-xs uppercase tracking-wider font-semibold shadow-md cursor-pointer"
                   >
                     Submit
                   </button>

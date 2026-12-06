@@ -46,14 +46,14 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#6B0F23] relative selection:bg-[#6B0F23] selection:text-white font-serif antialiased overflow-x-hidden">
+    <div className="min-h-screen bg-[#F8F0E5] text-[#84543D] relative selection:bg-[#84543D] selection:text-white font-serif antialiased overflow-x-hidden">
       {/* 1. Global Luxury Floral Background Wallpaper (Enriches entire page with burgundy roses & gold swirls) */}
       <div
         className="fixed inset-0 pointer-events-none opacity-[0.24] z-0 bg-repeat bg-[length:380px_auto]"
         style={{ backgroundImage: 'url(/images/floral-bg.jpg)' }}
       />
       {/* 2. Soft Burgundy Ambient Tone */}
-      <div className="fixed inset-0 pointer-events-none bg-gradient-to-b from-[#7B112E]/[0.02] via-transparent to-[#7B112E]/[0.03] z-0" />
+      <div className="fixed inset-0 pointer-events-none bg-gradient-to-b from-[#84543D]/[0.02] via-transparent to-[#84543D]/[0.03] z-0" />
 
       {/* Floating Audio Player (Bottom-right matching reference) */}
       <AudioPlayer
@@ -65,7 +65,7 @@ export default function App() {
       {/* Floating Top Control Toolbar */}
       <div className="fixed top-3 left-0 right-0 z-40 px-3 flex items-center justify-between pointer-events-none">
         <div className="pointer-events-auto">
-          <span className="w-8 h-8 rounded-full bg-[#6B0F23] text-white text-xs font-bold flex items-center justify-center shadow-md">
+          <span className="w-8 h-8 rounded-full bg-[#84543D] text-white text-xs font-bold flex items-center justify-center shadow-md">
             {currentCouple.monogram}
           </span>
         </div>
@@ -75,9 +75,9 @@ export default function App() {
           <button
             onClick={handleReopenEnvelope}
             title="View Cover Screen"
-            className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#FAF8F5]/90 backdrop-blur-xs border border-[#6B0F23]/20 text-[11px] text-[#6B0F23] shadow-xs hover:bg-[#6B0F23] hover:text-white transition-colors cursor-pointer"
+            className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#F8F0E5]/90 backdrop-blur-xs border border-[#84543D]/20 text-[11px] text-[#84543D] shadow-xs hover:bg-[#84543D] hover:text-white transition-colors cursor-pointer"
           >
-            <Mail className="w-3 h-3 text-[#7B112E]" />
+            <Mail className="w-3 h-3 text-[#84543D]" />
             <span>Cover</span>
           </button>
         </div>
@@ -93,7 +93,7 @@ export default function App() {
       />
 
       {/* Main Page Content (Centered Mobile-First Frame with Floral Pattern) */}
-      <div className="w-full max-w-md mx-auto shadow-sm min-h-screen bg-[#FAF8F5]/95 relative overflow-hidden">
+      <div className="w-full max-w-md mx-auto shadow-sm min-h-screen bg-[#F8F0E5]/95 relative overflow-hidden">
         {/* Subtle Inner Floral Background Accent */}
         <div
           className="absolute inset-0 pointer-events-none opacity-[0.14] z-0 bg-repeat bg-[length:320px_auto]"

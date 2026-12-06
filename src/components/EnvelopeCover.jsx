@@ -70,7 +70,7 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
         spread: 140,
         startVelocity: 45,
         origin: { y: 0.72 },
-        colors: ['#6B0F23', '#8B1E37', '#5E0D22', '#C8B896', '#FAF8F5'],
+        colors: ['#84543D', '#84543D', '#84543D', '#C8B896', '#F8F0E5'],
         scalar: 1.3,
       });
 
@@ -83,7 +83,7 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
           spread: 80,
           startVelocity: 55,
           origin: { x: 0.15, y: 0.75 },
-          colors: ['#7B112E', '#9E1B32', '#C8B896', '#E8C8D0'],
+          colors: ['#84543D', '#84543D', '#C8B896', '#E8C8D0'],
           scalar: 1.2,
         });
         // Right cannon shooting up and left
@@ -93,7 +93,7 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
           spread: 80,
           startVelocity: 55,
           origin: { x: 0.85, y: 0.75 },
-          colors: ['#7B112E', '#9E1B32', '#C8B896', '#E8C8D0'],
+          colors: ['#84543D', '#84543D', '#C8B896', '#E8C8D0'],
           scalar: 1.2,
         });
       }, 150);
@@ -105,7 +105,7 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
           spread: 160,
           startVelocity: 30,
           origin: { y: 0.25 },
-          colors: ['#8B1538', '#5E0D22', '#D4AF37', '#FAF8F5'],
+          colors: ['#84543D', '#84543D', '#D4AF37', '#F8F0E5'],
           scalar: 1.2,
           gravity: 0.75,
         });
@@ -128,15 +128,15 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
           key="envelope-modal"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, scale: 1.08, transition: { duration: 0.7, ease: [0.16, 1, 0.3, 1] } }}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#4D0817] p-4 sm:p-6 select-none overflow-hidden"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#84543D] p-4 sm:p-6 select-none overflow-hidden"
         >
           {/* SVG Definitions for Rose Petals */}
           <svg className="absolute w-0 h-0 pointer-events-none">
             <defs>
               <linearGradient id="burgundyPetalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#9E1B32" />
-                <stop offset="50%" stopColor="#6B0F23" />
-                <stop offset="100%" stopColor="#430713" />
+                <stop offset="0%" stopColor="#84543D" />
+                <stop offset="50%" stopColor="#84543D" />
+                <stop offset="100%" stopColor="#84543D" />
               </linearGradient>
             </defs>
           </svg>
@@ -146,7 +146,7 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
             initial={{ scale: 0.94, opacity: 0, y: 20 }}
             animate={{ scale: 1, opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: "easeOut" }}
-            className="relative w-full max-w-[340px] sm:max-w-[370px] bg-[#FAF8F5] rounded-[32px] p-8 sm:p-10 text-center shadow-[0_25px_60px_rgba(0,0,0,0.45)] border border-[#E9E4DB] overflow-visible"
+            className="relative w-full max-w-[340px] sm:max-w-[370px] bg-[#F8F0E5] rounded-[32px] p-8 sm:p-10 text-center shadow-[0_25px_60px_rgba(0,0,0,0.45)] border border-[#E9E4DB] overflow-visible"
           >
             {/* Subtle Burgundy Floral Wallpaper in Card Background */}
             <div
@@ -158,39 +158,39 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
             <div className="relative z-10 flex flex-col items-center">
               {/* Top Heart Badge with Soft Burgundy Glow */}
               <div className="relative my-2 mb-6">
-                <div className="absolute inset-0 rounded-full bg-[#6B0F23]/35 blur-md scale-150" />
-                <div className="relative w-14 h-14 rounded-full bg-[#6B0F23] flex items-center justify-center shadow-md">
+                <div className="absolute inset-0 rounded-full bg-[#84543D]/35 blur-md scale-150" />
+                <div className="relative w-14 h-14 rounded-full bg-[#84543D] flex items-center justify-center shadow-md">
                   <Heart className="w-6 h-6 text-white fill-white" />
                 </div>
               </div>
 
               {/* Couple Names in Burgundy */}
               <div className="space-y-0.5 my-1">
-                <h1 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.12em] text-[#6B0F23] uppercase">
+                <h1 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.12em] text-[#84543D] uppercase">
                   {couple.coverGroom || couple.groom || 'MOHAMED'}
                 </h1>
-                <p className="font-serif italic text-lg text-[#6B0F23]/80 font-normal">
+                <p className="font-serif italic text-lg text-[#84543D]/80 font-normal">
                   &
                 </p>
-                <h1 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.12em] text-[#6B0F23] uppercase">
+                <h1 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.12em] text-[#84543D] uppercase">
                   {couple.coverBride || couple.bride || 'EMAN'}
                 </h1>
               </div>
 
               {/* Thin line with diamond ornament in Burgundy */}
               <div className="flex items-center justify-center gap-2 w-32 my-4">
-                <div className="h-[0.8px] bg-[#6B0F23]/30 flex-1" />
-                <div className="w-1.5 h-1.5 rotate-45 border border-[#6B0F23]/50 bg-[#6B0F23]/20" />
-                <div className="h-[0.8px] bg-[#6B0F23]/30 flex-1" />
+                <div className="h-[0.8px] bg-[#84543D]/30 flex-1" />
+                <div className="w-1.5 h-1.5 rotate-45 border border-[#84543D]/50 bg-[#84543D]/20" />
+                <div className="h-[0.8px] bg-[#84543D]/30 flex-1" />
               </div>
 
               {/* Date in Burgundy */}
-              <p className="font-serif text-base sm:text-lg text-[#6B0F23] font-normal tracking-wide">
+              <p className="font-serif text-base sm:text-lg text-[#84543D] font-normal tracking-wide">
                 {eventDate.display}
               </p>
 
               {/* Subtitle: Cordially Invites */}
-              <p className="font-serif text-sm sm:text-base text-[#6B0F23]/80 tracking-wide mt-3 mb-6">
+              <p className="font-serif text-sm sm:text-base text-[#84543D]/80 tracking-wide mt-3 mb-6">
                 Cordially Invites
               </p>
 
@@ -236,12 +236,12 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
                             </svg>
                           ) : (
                             <svg viewBox="0 0 24 24" className="w-8 h-8 sm:w-9 sm:h-9">
-                              <circle cx="12" cy="12" r="10" fill="#5E0D22" />
+                              <circle cx="12" cy="12" r="10" fill="#84543D" />
                               <path
                                 d="M12 5 C8.5 5 7 8 7 12 C7 16.5 12 19 12 19 C12 19 17 16.5 17 12 C17 8 15.5 5 12 5 Z"
-                                fill="#9E1B32"
+                                fill="#84543D"
                               />
-                              <circle cx="12" cy="11" r="2.5" fill="#FAF8F5" />
+                              <circle cx="12" cy="11" r="2.5" fill="#F8F0E5" />
                             </svg>
                           )}
                         </motion.div>
@@ -256,7 +256,7 @@ export default function EnvelopeCover({ couple, eventDate, isOpened, onOpen, onS
                   whileTap={{ scale: 0.96 }}
                   onClick={handleOpenClick}
                   disabled={isOpening}
-                  className="w-full max-w-[200px] py-3 rounded-full bg-[#6B0F23] hover:bg-[#500A1A] text-white font-serif tracking-wider font-semibold text-sm sm:text-base shadow-[0_8px_20px_rgba(107,15,35,0.38)] transition-all duration-300 cursor-pointer relative z-10"
+                  className="w-full max-w-[200px] py-3 rounded-full bg-[#84543D] hover:bg-[#84543D] text-white font-serif tracking-wider font-semibold text-sm sm:text-base shadow-[0_8px_20px_rgba(132,84,61,0.38)] transition-all duration-300 cursor-pointer relative z-10"
                 >
                   {isOpening ? 'Opening...' : 'Open'}
                 </motion.button>

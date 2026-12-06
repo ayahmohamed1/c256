@@ -10,7 +10,7 @@ export default function Timeline({ timeline }) {
       <FloralBouquetCorner position="bottom-right" className="w-24 sm:w-32 -bottom-4 -right-4 opacity-70" />
 
       {/* Header: WEDDING DAY SCHEDULE */}
-      <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#6B0F23] uppercase text-center mb-10">
+      <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#84543D] uppercase text-center mb-10">
         WEDDING DAY SCHEDULE
       </h2>
 
@@ -34,17 +34,17 @@ export default function Timeline({ timeline }) {
               >
                 {/* Left Side: Time */}
                 <div className="w-1/2 pr-6 text-right">
-                  <span className="font-serif text-xs sm:text-sm font-medium text-[#6B0F23] tracking-wider">
+                  <span className="font-serif text-xs sm:text-sm font-medium text-[#84543D] tracking-wider">
                     {item.time}
                   </span>
                 </div>
 
                 {/* Center Node: Burgundy Dot */}
-                <div className="absolute left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-[#6B0F23] ring-2 ring-[#FAF8F5] z-10" />
+                <div className="absolute left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-[#84543D] ring-2 ring-[#F8F0E5] z-10" />
 
                 {/* Right Side: Title */}
                 <div className="w-1/2 pl-6 text-left">
-                  <span className="font-serif text-xs sm:text-sm font-medium text-[#6B0F23] tracking-wide">
+                  <span className="font-serif text-xs sm:text-sm font-medium text-[#84543D] tracking-wide">
                     {item.title}
                   </span>
                 </div>

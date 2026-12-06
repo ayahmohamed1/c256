@@ -52,16 +52,16 @@ export function FloralBouquetCorner({ position = 'top-right', className = 'w-28 
  */
 export function CelestialCalendarFrame({ children, className = '' }) {
   return (
-    <div className={`relative p-5 sm:p-7 rounded-2xl bg-[#FCFBF7]/95 backdrop-blur-xs border-[1.5px] border-[#C8B896] shadow-[0_4px_25px_rgba(20,40,70,0.06)] overflow-hidden ${className}`}>
+    <div className={`relative p-5 sm:p-7 rounded-2xl bg-[#F8F0E5]/95 backdrop-blur-xs border-[1.5px] border-[#C8B896] shadow-[0_4px_25px_rgba(20,40,70,0.06)] overflow-hidden ${className}`}>
       {/* Top Left Medallion */}
       <div className="absolute top-1 left-1 w-10 h-10 sm:w-12 sm:h-12 pointer-events-none z-10">
         <svg viewBox="0 0 50 50" fill="none" className="w-full h-full">
-          <circle cx="22" cy="22" r="16" fill="#5A0B1D" />
-          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#FCFBF7" />
+          <circle cx="22" cy="22" r="16" fill="#84543D" />
+          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#F8F0E5" />
           <circle cx="26" cy="18" r="1" fill="#D4AF37" />
           <circle cx="28" cy="24" r="0.8" fill="#D4AF37" />
           <path d="M 4 22 C 4 10, 10 4, 22 4" stroke="#C8B896" strokeWidth="1.5" strokeLinecap="round" />
-          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#5A0B1D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
+          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#84543D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
           <circle cx="6" cy="6" r="2" fill="#C8B896" />
         </svg>
       </div>
@@ -69,12 +69,12 @@ export function CelestialCalendarFrame({ children, className = '' }) {
       {/* Top Right Medallion */}
       <div className="absolute top-1 right-1 w-10 h-10 sm:w-12 sm:h-12 pointer-events-none z-10 -scale-x-100">
         <svg viewBox="0 0 50 50" fill="none" className="w-full h-full">
-          <circle cx="22" cy="22" r="16" fill="#5A0B1D" />
-          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#FCFBF7" />
+          <circle cx="22" cy="22" r="16" fill="#84543D" />
+          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#F8F0E5" />
           <circle cx="26" cy="18" r="1" fill="#D4AF37" />
           <circle cx="28" cy="24" r="0.8" fill="#D4AF37" />
           <path d="M 4 22 C 4 10, 10 4, 22 4" stroke="#C8B896" strokeWidth="1.5" strokeLinecap="round" />
-          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#5A0B1D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
+          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#84543D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
           <circle cx="6" cy="6" r="2" fill="#C8B896" />
         </svg>
       </div>
@@ -82,12 +82,12 @@ export function CelestialCalendarFrame({ children, className = '' }) {
       {/* Bottom Left Medallion */}
       <div className="absolute bottom-1 left-1 w-10 h-10 sm:w-12 sm:h-12 pointer-events-none z-10 -scale-y-100">
         <svg viewBox="0 0 50 50" fill="none" className="w-full h-full">
-          <circle cx="22" cy="22" r="16" fill="#5A0B1D" />
-          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#FCFBF7" />
+          <circle cx="22" cy="22" r="16" fill="#84543D" />
+          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#F8F0E5" />
           <circle cx="26" cy="18" r="1" fill="#D4AF37" />
           <circle cx="28" cy="24" r="0.8" fill="#D4AF37" />
           <path d="M 4 22 C 4 10, 10 4, 22 4" stroke="#C8B896" strokeWidth="1.5" strokeLinecap="round" />
-          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#5A0B1D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
+          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#84543D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
           <circle cx="6" cy="6" r="2" fill="#C8B896" />
         </svg>
       </div>
@@ -95,12 +95,12 @@ export function CelestialCalendarFrame({ children, className = '' }) {
       {/* Bottom Right Medallion */}
       <div className="absolute bottom-1 right-1 w-10 h-10 sm:w-12 sm:h-12 pointer-events-none z-10 -scale-x-100 -scale-y-100">
         <svg viewBox="0 0 50 50" fill="none" className="w-full h-full">
-          <circle cx="22" cy="22" r="16" fill="#5A0B1D" />
-          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#FCFBF7" />
+          <circle cx="22" cy="22" r="16" fill="#84543D" />
+          <path d="M 23 12 A 10 10 0 0 0 23 32 A 8 8 0 0 1 23 12 Z" fill="#F8F0E5" />
           <circle cx="26" cy="18" r="1" fill="#D4AF37" />
           <circle cx="28" cy="24" r="0.8" fill="#D4AF37" />
           <path d="M 4 22 C 4 10, 10 4, 22 4" stroke="#C8B896" strokeWidth="1.5" strokeLinecap="round" />
-          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#5A0B1D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
+          <path d="M 2 32 C 2 8, 8 2, 32 2" stroke="#84543D" strokeWidth="0.8" strokeLinecap="round" strokeDasharray="1 2" />
           <circle cx="6" cy="6" r="2" fill="#C8B896" />
         </svg>
       </div>

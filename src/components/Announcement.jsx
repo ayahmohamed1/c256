@@ -29,13 +29,13 @@ export default function Announcement({ couple, eventDate }) {
 
           {/* Names Inside the Spacious Frame */}
           <div className="relative z-10 flex flex-col items-center justify-center px-10 text-center -mt-1">
-            <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.14em] text-[#6B0F23] uppercase leading-tight">
+            <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.14em] text-[#84543D] uppercase leading-tight">
               {couple.coverGroom || couple.groom || 'MOHAMED'}
             </h2>
-            <p className="font-serif italic text-sm sm:text-base text-[#6B0F23]/70 my-1">
+            <p className="font-serif italic text-sm sm:text-base text-[#84543D]/70 my-1">
               &
             </p>
-            <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.14em] text-[#6B0F23] uppercase leading-tight">
+            <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.14em] text-[#84543D] uppercase leading-tight">
               {couple.coverBride || couple.bride || 'EMAN'}
             </h2>
           </div>
@@ -49,15 +49,15 @@ export default function Announcement({ couple, eventDate }) {
           transition={{ duration: 0.6, delay: 0.25 }}
           className="mt-6 mb-6 text-center"
         >
-          <h3 className="font-serif text-lg sm:text-xl font-bold tracking-[0.22em] text-[#6B0F23] uppercase mb-2">
+          <h3 className="font-serif text-lg sm:text-xl font-bold tracking-[0.22em] text-[#84543D] uppercase mb-2">
             {couple.ceremonyHeader || 'CEREMONY INFO'}
           </h3>
 
           <div className="space-y-0.5">
-            <p className="font-serif text-xs sm:text-sm tracking-[0.2em] text-[#6B0F23] uppercase font-normal">
+            <p className="font-serif text-xs sm:text-sm tracking-[0.2em] text-[#84543D] uppercase font-normal">
               {couple.announcementLine1 || 'WE JOYFULLY ANNOUNCE'}
             </p>
-            <p className="font-serif text-xs sm:text-sm tracking-[0.2em] text-[#6B0F23] uppercase font-normal">
+            <p className="font-serif text-xs sm:text-sm tracking-[0.2em] text-[#84543D] uppercase font-normal">
               {couple.announcementLine2 || 'THE WEDDING OF OUR CHILDREN'}
             </p>
           </div>
@@ -73,25 +73,25 @@ export default function Announcement({ couple, eventDate }) {
         >
           {/* Groom */}
           <div className="flex flex-col items-center">
-            <h4 className="font-serif text-2xl sm:text-3xl text-[#6B0F23] font-normal tracking-wide">
+            <h4 className="font-serif text-2xl sm:text-3xl text-[#84543D] font-normal tracking-wide">
               {couple.groom}
             </h4>
-            <span className="text-[11px] sm:text-xs uppercase tracking-[0.38em] text-[#6B0F23]/75 font-medium mt-1">
+            <span className="text-[11px] sm:text-xs uppercase tracking-[0.38em] text-[#84543D]/75 font-medium mt-1">
               {couple.groomTitle || 'GROOM'}
             </span>
           </div>
 
           {/* & Symbol */}
-          <div className="font-serif italic text-xl sm:text-2xl text-[#6B0F23]/70 py-0.5">
+          <div className="font-serif italic text-xl sm:text-2xl text-[#84543D]/70 py-0.5">
             &
           </div>
 
           {/* Bride */}
           <div className="flex flex-col items-center">
-            <h4 className="font-serif text-2xl sm:text-3xl text-[#6B0F23] font-normal tracking-wide">
+            <h4 className="font-serif text-2xl sm:text-3xl text-[#84543D] font-normal tracking-wide">
               {couple.bride}
             </h4>
-            <span className="text-[11px] sm:text-xs uppercase tracking-[0.38em] text-[#6B0F23]/75 font-medium mt-1">
+            <span className="text-[11px] sm:text-xs uppercase tracking-[0.38em] text-[#84543D]/75 font-medium mt-1">
               {couple.brideTitle || 'BRIDE'}
             </span>
           </div>

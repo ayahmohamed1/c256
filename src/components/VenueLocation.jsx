@@ -6,19 +6,19 @@ export default function VenueLocation({ venue }) {
     <section id="venue" className="py-8 sm:py-12 px-4 max-w-md mx-auto text-center">
       {/* Venue Header */}
       <div className="mb-6">
-        <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#6B0F23] uppercase">
+        <h2 className="font-serif text-lg sm:text-xl font-bold tracking-[0.2em] text-[#84543D] uppercase">
           LOCATION
         </h2>
-        <h3 className="font-serif text-2xl sm:text-3xl text-[#6B0F23] font-normal tracking-wide mt-2">
+        <h3 className="font-serif text-2xl sm:text-3xl text-[#84543D] font-normal tracking-wide mt-2">
           {venue.name}
         </h3>
         {venue.subtitle && (
-          <p className="font-serif text-xs sm:text-sm text-[#6B0F23]/80 tracking-wider mt-1">
+          <p className="font-serif text-xs sm:text-sm text-[#84543D]/80 tracking-wider mt-1">
             {venue.subtitle}
           </p>
         )}
         {venue.address && (
-          <p className="font-serif text-[11px] sm:text-xs text-[#6B0F23]/65 tracking-wide mt-0.5">
+          <p className="font-serif text-[11px] sm:text-xs text-[#84543D]/65 tracking-wide mt-0.5">
             {venue.address}
           </p>
         )}
@@ -32,10 +32,10 @@ export default function VenueLocation({ venue }) {
             href={venue.googleMapsLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-white/95 hover:bg-white text-[#6B0F23] border border-[#6B0F23]/15 text-xs font-serif font-medium shadow-md transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-md bg-white/95 hover:bg-white text-[#84543D] border border-[#84543D]/15 text-xs font-serif font-medium shadow-md transition-all cursor-pointer"
           >
             <span>Open in Maps</span>
-            <ExternalLink className="w-3.5 h-3.5 text-[#6B0F23]" />
+            <ExternalLink className="w-3.5 h-3.5 text-[#84543D]" />
           </a>
         </div>
 

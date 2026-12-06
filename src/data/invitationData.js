@@ -69,7 +69,7 @@ export const invitationConfig = {
   dressCode: {
     theme: "Burgundy • Olive • Light Beige",
     palettes: [
-      { name: "Burgundy", hex: "#7B112E" },
+      { name: "Burgundy", hex: "#84543D" },
       { name: "Olive", hex: "#606C38" },
       { name: "Light Beige", hex: "#EAD8C0" },
     ],

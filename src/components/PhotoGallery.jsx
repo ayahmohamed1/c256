@@ -11,7 +11,7 @@ export default function PhotoGallery({ gallery }) {
   return (
     <section id="gallery" className="py-6 sm:py-8 px-4 max-w-lg mx-auto text-center">
       {/* Title */}
-      <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.25em] text-[#6B0F23] uppercase mb-6">
+      <h2 className="font-serif text-xl sm:text-2xl font-bold tracking-[0.25em] text-[#84543D] uppercase mb-6">
         PHOTO GALLERY
       </h2>
 
@@ -56,7 +56,7 @@ export default function PhotoGallery({ gallery }) {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-[#4D0817]/90 backdrop-blur-sm flex items-center justify-center p-4"
+            className="fixed inset-0 z-50 bg-[#84543D]/90 backdrop-blur-sm flex items-center justify-center p-4"
             onClick={() => setSelectedPhoto(null)}
           >
             <button

@@ -57,7 +57,7 @@ export default function AudioPlayer({
         onClick={handleToggle}
         title={isPlaying ? 'Pause Music' : 'Play Background Music'}
         aria-label={isPlaying ? 'Pause Music' : 'Play Background Music'}
-        className="w-11 h-11 rounded-full bg-[#6B0F23] hover:bg-[#500A1A] text-white shadow-[0_4px_15px_rgba(107,15,35,0.45)] flex items-center justify-center cursor-pointer transition-colors"
+        className="w-11 h-11 rounded-full bg-[#84543D] hover:bg-[#84543D] text-white shadow-[0_4px_15px_rgba(132,84,61,0.45)] flex items-center justify-center cursor-pointer transition-colors"
       >
         {/* Exact 3 vertical white equalizer bars matching screenshot */}
         <div className="flex items-end gap-1 h-4">
